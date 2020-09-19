@@ -6,7 +6,7 @@ Providing the facility to the customer/consumer for gas cylinder booking. Also t
 # Module of the project:
 1.Administration
 2.Registration
-3.Customer/Consumer User)
+3.Customer/Consumer (User)
 4.Distributor 
 5.Reports
 
